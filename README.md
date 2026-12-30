@@ -6,6 +6,7 @@ Create reusable speaking or singing voice identities through Muapi’s unified A
 
 ## Related Projects
 
+- [Voice Cloning API on Hugging Face](https://huggingface.co/Muapi/Voice-Cloning-API)
 - [Text-to-Speech API examples](https://github.com/Anil-matcha/Text-to-Speech-API) — use a cloned speaking voice in TTS workflows.
 - [Seed TTS 3.0 API examples](https://github.com/Anil-matcha/Seed-TTS-API) — multilingual preset-voice TTS with 520 voices and Chinese dialects.
 - [Speech-to-Text API examples](https://github.com/Anil-matcha/Speech-to-Text-API) — transcribe source or generated audio.
